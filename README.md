@@ -105,87 +105,51 @@ paper for details.
 
 ## Citation
 
-[1] W. A. Knaus, E. A. Draper, D. P. Wagner, and J. E. Zimmerman,
-“APACHE II: A severity of disease classification system,” Crit. Care
-Med., vol. 13, no. 10, pp. 818–829, 1985.
-[2] J. E. Zimmerman, A. A. Kramer, D. S. McNair, and F. M. Malila, “Acute
-Physiology and Chronic Health Evaluation (APACHE) IV: Hospital
-mortality assessment for today’s critically ill patients,” Crit. Care Med.,
-vol. 34, no. 5, pp. 1297–1310, 2006.
-[3] G. Ke et al., “LightGBM: A highly efficient gradient boosting decision
-tree,” in Proc. Adv. Neural Inf. Process. Syst., 2017.
-[4] S. M. Lundberg and S.-I. Lee, “A unified approach to interpreting model
-predictions,” in Proc. Adv. Neural Inf. Process. Syst., 2017.
-[5] M. W. Sjoding, R. P. Dickson, T. J. Iwashyna, S. E. Gay, and T. S.
-Valley, “Racial bias in pulse oximetry measurement,” N. Engl. J. Med.,
-vol. 383, no. 25, pp. 2477–2478, 2020.
-[6] Y. Kang et al., “A clinically practical and interpretable deep model for
-ICU mortality prediction with external validation,” in Proc. AMIA Annu.
-Symp., vol. 2020, pp. 629–637, 2021.
-[7] A. I. Wong et al., “Analysis of discrepancies between pulse oximetry
-and arterial oxygen saturation measurements by race and ethnicity
-and association with organ dysfunction and mortality,” JAMA Netw.
-Open, vol. 4, no. 11, Art. no. e2131674, 2021, doi: 10.1001/jamanet
-workopen.2021.31674.
-[8] A. Fawzy et al., “Racial and ethnic discrepancy in pulse oximetry
-and delayed identification of treatment eligibility among patients with
-COVID-19,” JAMA Intern. Med., vol. 182, no. 7, pp. 730–738, 2022,
-doi: 10.1001/jamainternmed.2022.1906.
-[9] J. D. Raffa, A. E. W. Johnson, Z. O’Brien, T. J. Pollard, R. G. Mark, L.
-A. Celi, D. Pilcher, and O. Badawi, “The Global Open Source Severity
-of Illness Score (GOSSIS),” Crit. Care Med., vol. 50, no. 7, pp. 1040
-1050, 2022, doi: 10.1097/CCM.0000000000005518.
-[10] “An explainable knowledge distillation method with XGBoost for ICU
-mortality prediction,” 2022. [Verify complete authors, journal, and DOI
-from PubMed before submission.]
-[11] “Interpretable machine learning model for early prediction of 28-day
-mortality in ICU patients with sepsis-induced coagulopathy: Develop
-ment and validation,” 2024. [Verify the complete bibliographic record
-before submission.]
-[12] G. S. Collins et al., “TRIPOD+AI statement: Updated guidance for
-reporting clinical prediction models that use regression or machine learn
-ing methods,” BMJ, vol. 385, Art. no. e078378, 2024, doi: 10.1136/bmj
-2023-078378.
-[13] “Explainable machine learning and online calculators to predict heart
-failure mortality in intensive care units,” ESC Heart Failure, vol. 12,
-no. 1, pp. 353–368, 2025. doi: 10.1002/ehf2.14805.
-[14] “Explainable machine learning model for prediction of 28-day all-cause
-mortality in immunocompromised patients in the intensive care unit: A
-retrospective cohort study based on MIMIC-IV database,” 2025. [Verify
-full authors, journal, and DOI before submission.]
-[15] P. Rockenschaub et al., “External validation of AI-based scoring systems
-in the ICU: A systematic review and meta-analysis,” BMC Med. Inform.
-Decis. Mak., 2025, doi: 10.1186/s12911-024-02830-7.
-[16] “Mortality prediction performance under geographical, temporal, and
-COVID-19 pandemic dataset shift: External validation of the Global
-Open-Source Severity of Illness Score model,” Crit. Care Explor., vol.
-7, no. 6, Art. no. e1275, 2025, doi: 10.1097/CCE.0000000000001275.
-[17] K. G. M. Moons et al., “PROBAST+AI: An updated quality, risk of bias,
-and applicability assessment tool for prediction models using regression
-or artificial intelligence methods,” BMJ, vol. 388, Art. no. e082505,
-2025, doi: 10.1136/bmj-2024-082505.
-[18] A. Dash et al., “Development and validation of a multivariable machine
-learning model for mortality prediction among intensive care unit
-patients,” Indian J. Crit. Care Med., vol. 30, no. 4, pp. 282–290, 2026,
-doi: 10.5005/jp-journals-10071-25157.
-[19] Y. Zhang, X. Chen, X. Tian et al., “A multicenter machine learning
-model for predicting ICU mortality in mechanically ventilated patients:
-Development and external validation,” BMC Med. Inform. Decis. Mak.,
-2026, doi: 10.1186/s12911-026-03590-2.
-[20] J. Allyn, M. Oliver, R. Cerveau, N. Allou, T. Barennes, and C.
-Ferdynus, “Multi-source data integration through pooling and transfer
-learning improves generalizability and specialization of deep learning
-models for ICU mortality and length of stay prediction: A four-database
-external validation study,” Crit. Care, vol. 30, Art. no. 364, 2026, doi:
-10.1186/s13054-026-06034-5.
-[21] A. Karim, J. Kim, and I. C. Jeong, “Interpretable machine learning
-for in-hospital mortality prediction in ICU patients using first-24-hour
-routine vital signs: A SHAP-based MIMIC-IV study,” Diagnostics, vol.
-16, no. 18, Art. no. 2982, 2026, doi: 10.3390/diagnostics16182982.
-[22] Z. Yan, X. Wang, X. Xu, Y. Guo, W. Chang, and J. He, “Deep learning
-based in-hospital mortality prediction using long-term sequential data in
-ICU patients: A multi-center validation study,” PeerJ, vol. 14, Art. no.
-e21631, 2026, doi: 10.7717/peerj.21631
+[1] W. A. Knaus, E. A. Draper, D. P. Wagner, and J. E. Zimmerman, “APACHE II: A severity of disease classification system,” Crit. Care Med., vol. 13, no. 10, pp. 818–829, 1985.
+
+[2] J. E. Zimmerman, A. A. Kramer, D. S. McNair, and F. M. Malila, “Acute Physiology and Chronic Health Evaluation (APACHE) IV: Hospital mortality assessment for today’s critically ill patients,” Crit. Care Med., vol. 34, no. 5, pp. 1297–1310, 2006.
+
+[3] G. Ke et al., “LightGBM: A highly efficient gradient boosting decision tree,” in Proc. Adv. Neural Inf. Process. Syst., 2017.
+
+[4] S. M. Lundberg and S.-I. Lee, “A unified approach to interpreting model predictions,” in Proc. Adv. Neural Inf. Process. Syst., 2017.
+
+[5] M. W. Sjoding, R. P. Dickson, T. J. Iwashyna, S. E. Gay, and T. S. Valley, “Racial bias in pulse oximetry measurement,” N. Engl. J. Med., vol. 383, no. 25, pp. 2477–2478, 2020.
+
+[6] Y. Kang et al., “A clinically practical and interpretable deep model for ICU mortality prediction with external validation,” in Proc. AMIA Annu. Symp., vol. 2020, pp. 629–637, 2021.
+
+[7] A. I. Wong et al., “Analysis of discrepancies between pulse oximetry and arterial oxygen saturation measurements by race and ethnicity and association with organ dysfunction and mortality,” JAMA Netw. Open, vol. 4, no. 11, Art. no. e2131674, 2021, doi: 10.1001/jamanet workopen.2021.31674.
+
+[8] A. Fawzy et al., “Racial and ethnic discrepancy in pulse oximetry and delayed identification of treatment eligibility among patients with COVID-19,” JAMA Intern. Med., vol. 182, no. 7, pp. 730–738, 2022, doi: 10.1001/jamainternmed.2022.1906.
+
+[9] J. D. Raffa, A. E. W. Johnson, Z. O’Brien, T. J. Pollard, R. G. Mark, L. A. Celi, D. Pilcher, and O. Badawi, “The Global Open Source Severity of Illness Score (GOSSIS),” Crit. Care Med., vol. 50, no. 7, pp. 1040 1050, 2022, doi: 10.1097/CCM.0000000000005518.
+
+[10] M. Lee, J. Raffa, M. Ghassemi, T. Pollard, S. Kalanidhi, O. Badawi, K. Matthys, and L. A. Celi, “WiDS (Women in Data Science) Datathon 2020: ICU Mortality Prediction (version 1.0.0),” PhysioNet, 2020, doi: 10.13026/vc0e-th79.
+
+[11] “An explainable knowledge distillation method with XGBoost for ICU mortality prediction,” 2022. [Verify complete authors, journal, and DOI from PubMed before submission.]
+
+[12] “Interpretable machine learning model for early prediction of 28-day mortality in ICU patients with sepsis-induced coagulopathy: Development and validation,” 2024. [Verify the complete bibliographic record before submission.]
+
+[13] G. S. Collins et al., “TRIPOD+AI statement: Updated guidance for reporting clinical prediction models that use regression or machine learning methods,” BMJ, vol. 385, Art. no. e078378, 2024, doi: 10.1136/bmj 2023-078378.
+
+[14] “Explainable machine learning and online calculators to predict heart failure mortality in intensive care units,” ESC Heart Failure, vol. 12, no. 1, pp. 353–368, 2025. doi: 10.1002/ehf2.14805.
+
+[15] “Explainable machine learning model for prediction of 28-day all-cause mortality in immunocompromised patients in the intensive care unit: A retrospective cohort study based on MIMIC-IV database,” 2025. [Verify full authors, journal, and DOI before submission.]
+
+[16] P. Rockenschaub et al., “External validation of AI-based scoring systems in the ICU: A systematic review and meta-analysis,” BMC Med. Inform. Decis. Mak., 2025, doi: 10.1186/s12911-024-02830-7.
+
+[17] “Mortality prediction performance under geographical, temporal, and COVID-19 pandemic dataset shift: External validation of the Global Open-Source Severity of Illness Score model,” Crit. Care Explor., vol. 7, no. 6, Art. no. e1275, 2025, doi: 10.1097/CCE.0000000000001275.
+
+[18] K. G. M. Moons et al., “PROBAST+AI: An updated quality, risk of bias, and applicability assessment tool for prediction models using regression or artificial intelligence methods,” BMJ, vol. 388, Art. no. e082505, 2025, doi: 10.1136/bmj-2024-082505.
+
+[19] A. Dash et al., “Development and validation of a multivariable machine learning model for mortality prediction among intensive care unit patients,” Indian J. Crit. Care Med., vol. 30, no. 4, pp. 282–290, 2026, doi: 10.5005/jp-journals-10071-25157.
+
+[20] Y. Zhang, X. Chen, X. Tian et al., “A multicenter machine learning model for predicting ICU mortality in mechanically ventilated patients: Development and external validation,” BMC Med. Inform. Decis. Mak., 2026, doi: 10.1186/s12911-026-03590-2.
+
+[21] J. Allyn, M. Oliver, R. Cerveau, N. Allou, T. Barennes, and C. Ferdynus, “Multi-source data integration through pooling and transfer learning improves generalizability and specialization of deep learning models for ICU mortality and length of stay prediction: A four-database external validation study,” Crit. Care, vol. 30, Art. no. 364, 2026, doi: 10.1186/s13054-026-06034-5.
+
+[22] A. Karim, J. Kim, and I. C. Jeong, “Interpretable machine learning for in-hospital mortality prediction in ICU patients using first-24-hour routine vital signs: A SHAP-based MIMIC-IV study,” Diagnostics, vol. 16, no. 18, Art. no. 2982, 2026, doi: 10.3390/diagnostics16182982.
+
+[23] Z. Yan, X. Wang, X. Xu, Y. Guo, W. Chang, and J. He, “Deep learning based in-hospital mortality prediction using long-term sequential data in ICU patients: A multi-center validation study,” PeerJ, vol. 14, Art. no. e21631, 2026, doi: 10.7717/peerj.21631
 
 ## Contact
 
